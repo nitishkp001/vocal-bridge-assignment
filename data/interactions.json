@@ -1,0 +1,35 @@
+[
+  {
+    "id": "d03abb4e-80fa-4f73-8925-0547a45ce791",
+    "timestamp": "2025-11-07T14:59:42.861Z",
+    "client": "healthcare",
+    "sttProvider": "mock-openai",
+    "llmProvider": "mock-openai",
+    "transcription": "Can I get my account information?",
+    "response": "I'm here to assist with your healthcare needs. While I can't access financial information, I can help you schedule appointments, refill prescriptions, or find specialists. What would be most helpful for you today?",
+    "processingTime": 3805,
+    "audioSize": 123944
+  },
+  {
+    "id": "f69d2f27-8ac7-42fe-be93-2862a4fbe965",
+    "timestamp": "2025-11-07T15:01:04.832Z",
+    "client": "banking",
+    "sttProvider": "mock-google",
+    "llmProvider": "mock-openai",
+    "transcription": "What is my balance please?",
+    "response": "Your total account balance is $12,456.78. This is higher than last month by $234.56. Would you like to see a detailed transaction history or set up balance alerts?",
+    "processingTime": 3306,
+    "audioSize": 27
+  },
+  {
+    "id": "2ff26e3a-d6af-45ec-8f1d-db090645236b",
+    "timestamp": "2025-11-07T15:03:25.030Z",
+    "client": "banking",
+    "sttProvider": "mock-google",
+    "llmProvider": "mock-openai",
+    "transcription": "What's my account balance?",
+    "response": "I can see your account balance is $12,456.78. You have $8,234.56 in checking and $4,222.22 in savings. Is there anything specific about your accounts you'd like to know?",
+    "processingTime": 3310,
+    "audioSize": 57290
+  }
+]
